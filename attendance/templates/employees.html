@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+</head>
+<body>
+
+<h1>Employees</h1>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Telegram ID</th>
+    </tr>
+
+    {% for employee in employees %}
+    <tr>
+        <td>{{ employee.name }}</td>
+        <td>{{ employee.telegram_id }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
